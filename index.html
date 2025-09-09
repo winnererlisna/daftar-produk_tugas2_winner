@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Table</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: linear-gradient(135deg, #ffe6f3, #e6f7ff); /* pink pastel & biru pastel */
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background-color: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    }
+    caption {
+        font-size: 1.6em;
+        font-weight: bold;
+        margin-bottom: 12px;
+        color: #ff80b5; /* pink pastel */
+        text-shadow: 1px 1px #d0ecff;
+    }
+    th, td {
+        padding: 14px;
+        text-align: center;
+        border: 1px solid #f9dff0; /* garis lembut pastel pink */
+    }
+    th {
+        background: linear-gradient(135deg, #ffb6d9, #a8d8ff); /* pink pastel → biru pastel */
+        color: #4f4f4f;
+        font-weight: bold;
+    }
+    tr:nth-child(even) {
+        background-color: #ffeef7; /* soft pink pastel */
+    }
+    tr:nth-child(odd) {
+        background-color: #edf7ff; /* soft biru pastel */
+    }
+    tr:hover {
+        background-color: #ffdff0; /* hover pink pastel */
+        transition: background-color 0.3s ease;
+    }
+    td {
+        color: #555;
+    }
+    td img {
+        width: 60px;
+        height: auto;
+        border-radius: 10px;
+        border: 2px solid #cce7ff; /* border biru pastel */
+    }
+    td:nth-child(6) { /* kolom harga */
+        font-weight: bold;
+        color: #ff66a3; /* pink pastel lebih cerah */
+    }
+</style>
+
+
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Product List</caption>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>NAMA PRODUK</th>
+                <th>GAMBAR</th>
+                <th>KODE</th>
+                <th>KATEGORI</th>
+                <th>HARGA</th>
+                <th>STOK</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Cushion</td>
+                <td><img src="TIME-PHORIA-Timeless-Lumina-Matte-Perfection-Cushion-8.webp"></td>
+                <td>300609</td>
+                <td>Make-up</td>
+                <td>198.000</td>
+                <td>2000</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Lip Gloss</td>
+                <td><img src="s-l1200 (1).jpg"></td>
+                <td>270608</td>
+                <td>Make-up</td>
+                <td>180.000</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Setting Spray</td>
+                <td><img src="54122c6c3a3d427283fdbc3466a02ec5~tplv-aphluv4xwc-resize-jpeg_800_800.jpeg"></td>
+                <td>111111</td>
+                <td>Make-up</td>
+                <td>188.000</td>
+                <td>700</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Liquid Blush</td>
+                <td><img src="id-11134208-7ras8-m5uuzcnbgnml85.jpg"></td>
+                <td>223344</td>
+                <td>Make-up</td>
+                <td>175.000</td>
+                <td>200</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Contour</td>
+                <td><img src="WTCID-51220-extra1-zoom.avif"></td>
+                <td>505050</td>
+                <td>Make-up</td>
+                <td>178.000</td>
+                <td>100</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
